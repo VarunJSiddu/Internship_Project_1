@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="left-section">
+            <h1>AI Resume Analyzer</h1>
+            <p class="subtitle">
+                Upload your resume and get instant AI-based analysis.
+            </p>
+
+            <div class="upload-box">
+                <input type="file" id="resumeFile">
+                <button onclick="analyzeResume()">Analyze Resume</button>
+            </div>
+        </div>
+
+        <div class="right-section">
+
+            <div class="score-card">
+                <h2>Resume Score</h2>
+                <div class="circle">
+                    <span id="score">0%</span>
+                </div>
+            </div>
+
+            <div class="analysis-box">
+                <h3>Analysis Report</h3>
+
+                <div class="report">
+                    <p>✔ Skills Match</p>
+                    <div class="bar">
+                        <div class="fill skills"></div>
+                    </div>
+                </div>
+
+                <div class="report">
+                    <p>✔ Experience</p>
+                    <div class="bar">
+                        <div class="fill experience"></div>
+                    </div>
+                </div>
+
+                <div class="report">
+                    <p>✔ Project Quality</p>
+                    <div class="bar">
+                        <div class="fill projects"></div>
+                    </div>
+                </div>
+
+                <div class="report">
+                    <p>✔ ATS Compatibility</p>
+                    <div class="bar">
+                        <div class="fill ats"></div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
